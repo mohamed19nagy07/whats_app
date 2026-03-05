@@ -54,7 +54,6 @@ class MyApp extends StatelessWidget {
                 scrollDirection: Axis.horizontal,
                 itemCount: filters.length,
                 itemBuilder: (context, index) {
-                  int selected = 0;
                   return Padding(
                     padding: EdgeInsets.symmetric(vertical: 5),
                     child: Container(
